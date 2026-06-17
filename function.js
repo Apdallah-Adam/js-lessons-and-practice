@@ -39,5 +39,38 @@ function tiro(){
     console.log(num)
 }
 
-tiro()
+// tiro()
+
+//--------------------------------------------------------------------------------------------------------------//
+
+// ARROW FUNCTION
+    
+    //CALLBACK
+
+function dosomething(Callback) {
+    console.log("Dosomething")
+    Callback()
+} 
+
+function oncomplate() {
+    console.log("opration complate!")
+}
+
+// dosomething(oncomplate)
+
+
+// Anouymoun callback
+
+// TIME OUT 
+
+setTimeout(function () {
+    console.log("this is callback excuted after 5 seconds")
+}, 5000)
+
+
+
+
+
+
+
 

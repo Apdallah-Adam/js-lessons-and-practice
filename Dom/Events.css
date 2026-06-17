@@ -1,0 +1,21 @@
+/* *{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+
+#element {
+    width: 100px;
+    height: 100px;
+    color: #ffff;
+    background-color: #0000;
+    /* margin-top: 20px; */
+
+
+#element{
+    color: #0000;
+    /* margin-top: 10px; */
+}
+
+

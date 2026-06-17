@@ -54,27 +54,71 @@
     // condition if and else
 
 
-        let number = prompt("enter the number: ")
+        // let number = prompt("enter the number: ")
 
-        if (number==1){
-            console.log("this is number one ")
-        }
+        // if (number==1){
+        //     console.log("this is number one ")
+        // }
 
-        else if (number==2){
-            console.log("this is number two ")
-        }
+        // else if (number==2){
+        //     console.log("this is number two ")
+        // }
 
-        else if (number==3){
-            console.log("this is number three ")
-        }
+        // else if (number==3){
+        //     console.log("this is number three ")
+        // }
 
-        else if (number==4){
-            console.log("this is number four ")
-        }
+        // else if (number==4){
+        //     console.log("this is number four ")
+        // }
 
 
 
         // s
+
+        // calculater
+
+     //    let num1=prompt("enter the num1: ")
+     //    let sign=prompt("enter the sign: ")
+     //    let num2=prompt("enter the num2: ")
+
+     //    if(sign== "+"){
+     //        console.log(num1+num2)
+     //    }
+
+     //    else if(sign=="-"){
+     //         console.log(num1-num2)
+     //    }
+
+     //    else if(sign=="*"){
+     //         console.log(num1*num2)
+     //    }
+
+     //    else if(sign=="/"){
+     //         console.log(num1/num2)
+     //    }
+
+     //    else{
+     //         console.log("is not valid num")
+     //    }
+
+
+     //       WEATHER SYSTEM
+
+     let temprature = prompt("enter todays temprature : ")
+     
+     if (temprature >= 29){
+          console.log(`the temprature is  ${temprature}  so it's hot , Drink a lot of water`)
+     }
+
+     else if (temprature >= 20 && temprature < 29){
+          console.log(`the temprature is  ${temprature} , so the weather is nice `)
+
+     }
+
+     else {
+          console.log(`the temprature is  ${temprature}  , so it's cold , wear warm clothers`)
+     }
 
 
     

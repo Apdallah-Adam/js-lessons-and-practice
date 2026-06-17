@@ -1,8 +1,8 @@
 // switches methords
 
-// let day = 3
+let malmo = 6
 
-switch(day){
+switch(malmo){
     case 1:
         console.log("its saterday")
         break
@@ -28,44 +28,44 @@ switch(day){
 
 //  days and time
 
-let date = new Date();
-let days = date.getDate();
+// let date = new Date();
+// let days = date.getDate();
 
-switch(days){
-    case 1:
-        console.log("its saterday")
-        break
+// switch(days){
+//     case 1:
+//         console.log("its saterday")
+//         break
 
-    case 2:
-        console.log("its saterday")
-         break
-
-
-    case 3:
-        console.log("its monday")
-        break
+//     case 2:
+//         console.log("its saterday")
+//          break
 
 
-    case 4:
-        console.log("its tuesday")
-        break
+//     case 3:
+//         console.log("its monday")
+//         break
 
 
-    case 5:
-        console.log("its wenesday")
-        break
+//     case 4:
+//         console.log("its tuesday")
+//         break
 
 
-    case 6:
-        console.log("its thuesday")
-        break
+//     case 5:
+//         console.log("its wenesday")
+//         break
 
 
-    case 7:
-        console.log("its friday")
-        break
+//     case 6:
+//         console.log("its thuesday")
+//         break
 
-     default:
-        console.log("is not valid number")
 
-}
+//     case 7:
+//         console.log("its friday")
+//         break
+
+//      default:
+//         console.log("is not valid number")
+
+// }

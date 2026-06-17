@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <link rel="stylesheet" href="Events.css"> -->
+    <title>Events</title>
+
+    <style>
+        #element{
+            width: 100px;
+            height: 100px;
+            color: #ffff;
+            background-color: #0000;
+            margin-top: 10px;
+
+        }
+    </style>
+
+</head>
+<body>
+    <button id="btn">click me!</button>
+
+    <div id="element">
+        hover over me!
+    </div>
+
+ 
+
+
+ <script  src="Events.js">
+
+    let element = document.getElementById('element')
+
+        // mouseover event
+
+        element = document.addEventListener('mouseover', function () {
+            element.style.backgroundcolor = "green"
+        })
+
+        //  mouseout event
+
+        element = document.addEventListener('mouseout', function () {
+            element.style.backgroundcolor = 'blue'
+        })
+
+ </script>
+
+ 
+
+ 
+
+   
+
+</body>
+</html>
